@@ -1,0 +1,7 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins-Black.ttf');
+}
+html {
+    font-family: 'Poppins', sans-serif;
+}
